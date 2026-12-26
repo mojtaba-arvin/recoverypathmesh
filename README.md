@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# RecoveryPathMesh
+
+**Status: candidate — product readiness is deferred.**
+
+RecoveryPathMesh is a proposed adaptive exercise and rehabilitation-support concept spanning home, gym, and outdoor settings. The intended direction is movement-informed progress tracking and exercise-plan adaptation, with qualified clinician oversight wherever rehabilitation or patient care is involved.
+
+This repository is a prepared engineering foundation only. It does not implement movement analysis, exercise prescription, rehabilitation planning, patient monitoring, clinical decision support, diagnosis, or treatment. No validated clinical protocol, medical-device determination, patient dataset, sensor integration, or outcome evidence is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and qualified clinical/safety reviewers appropriate to the intended scope.
+- Direct evidence for distinct users, buyers, and validated workflows across the proposed settings.
+- A precise boundary against HomePhysioCoachMesh and existing prescribed home-exercise workflows.
+- A clinically reviewed intended-purpose statement, contraindications, escalation rules, clinician oversight, and human override.
+- A documented assessment of applicable medical-device and health-data regulatory requirements in target jurisdictions.
+- Data rights, lawful basis/consent where applicable, health-data classification, privacy, security, access control, tenant isolation, retention/deletion, and audit controls.
+- Representative, ethically sourced and permissioned validation data; clinically meaningful outcomes; subgroup/error analysis; reproducible evaluation; and safety testing.
+- Approved deployment, incident response, monitoring, support, and naming strategy.
+
+**Naming status:** RecoveryPathMesh is provisional and not legally or commercially cleared.
+
+Do not use this repository to diagnose, prescribe, triage, or make autonomous clinical decisions. Do not commit real patient or health data here. No clinical effectiveness, safety, regulatory conformity, or medical-device status is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
